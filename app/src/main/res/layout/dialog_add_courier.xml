@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/courier_image"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@drawable/add_image"
+        />
+
+    <EditText
+        android:id="@+id/courier_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="কুরিয়ার নাম"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/courier_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="সম্পূর্ণ ঠিকানা"
+        android:inputType="textPostalAddress"/>
+
+    <EditText
+        android:id="@+id/courier_contact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="মোবাইল নম্বর"
+        android:inputType="phone"/>
+
+
+
+
+</LinearLayout>

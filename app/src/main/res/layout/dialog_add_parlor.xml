@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/parlorNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="পার্লারের নাম" />
+
+    <EditText
+        android:id="@+id/parlorAddressInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="পার্লারের ঠিকানা" />
+
+    <EditText
+        android:id="@+id/parlorServicesInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="সার্ভিস সমূহ" />
+
+    <EditText
+        android:id="@+id/parlorContactInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="মোবাইল নাম্বার" />
+</LinearLayout>

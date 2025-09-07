@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/add_image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/add_image"
+            />
+
+        <EditText
+            android:id="@+id/doctorNameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="ডাক্তারের নাম"
+            android:inputType="text" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/spainner_bg"
+            android:layout_marginTop="8dp"
+            android:weightSum="4">
+
+            <Spinner
+                android:id="@+id/specialistSpinner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:layout_weight="3"
+                android:backgroundTint="@color/my_light_primary"
+                />
+
+
+
+        </LinearLayout>
+
+
+
+        <EditText
+            android:id="@+id/workplaceEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="কর্মস্থল"
+            android:layout_marginTop="8dp"
+            android:inputType="textImeMultiLine" />
+
+        <EditText
+            android:id="@+id/treatmentEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="যেসব রোগের চিকিৎসা করেন"
+            android:layout_marginTop="8dp"
+            android:inputType="textImeMultiLine" />
+
+        <EditText
+            android:id="@+id/contactNumberEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="মোবাইল নম্বর"
+            android:layout_marginTop="8dp"
+            android:inputType="phone" />
+
+        <EditText
+            android:id="@+id/chamber1EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="চেম্বার ১"
+            android:layout_marginTop="8dp"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/chamber2EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="চেম্বার ২"
+            android:layout_marginTop="8dp"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/chamber3EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="চেম্বার ৩"
+            android:layout_marginTop="8dp"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/chamber4EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="চেম্বার ৪"
+            android:layout_marginTop="8dp"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/chamber5EditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="চেম্বার ৫"
+            android:layout_marginTop="8dp"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/submitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="সাবমিট"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

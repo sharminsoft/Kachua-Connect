@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="5dp"
+    app:cardCornerRadius="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+
+        >
+
+
+        <ImageView
+            android:id="@+id/doctorImageView"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/doctorNameTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Doctor Name"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/specialistTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specialist"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/workplaceTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Workplace"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/treatmentTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Treatment"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/chambersTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chambers"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/doctorContactNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:paddingBottom="5dp"
+            android:paddingEnd="10dp"
+            android:background="@drawable/curve_bg"
+            android:textColor="@color/white"
+            android:drawableLeft="@drawable/round_call_24"
+            android:drawableTint="@color/white"
+            android:text="01735463276"
+            android:layout_marginTop="5dp"
+            android:paddingTop="5dp" />
+
+    </LinearLayout>
+
+
+</androidx.cardview.widget.CardView>

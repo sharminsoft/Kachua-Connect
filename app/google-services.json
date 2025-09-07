@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "335764003496",
+    "project_id": "kachua-connect",
+    "storage_bucket": "kachua-connect.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:335764003496:android:26d770500ad17769f1c09d",
+        "android_client_info": {
+          "package_name": "com.itstore.kachuaconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgDbspVbOytjGZmKy4i9MCesNV0iDVna8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

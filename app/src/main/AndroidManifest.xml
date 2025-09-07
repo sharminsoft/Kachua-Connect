@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KachuaConnect"
+        tools:targetApi="31">
+        <activity
+            android:name=".Activitys.EducationalInstitutionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.OnlineMediaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.TvChannelActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.NewspaperActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.JournalistActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.HotelAndRestHouseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.LongDistanceTransportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.LocalTransportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.HouseRentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.CourierServiceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.LawyerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.DocumentWriterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.ParlorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.NurseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.SearchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.DoctorsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.HospitalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.OccupationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.QuizActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.InstitutionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.CoursesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.EmargencyContactDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.DeveloperInfoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Activitys.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name="io.appwrite.views.CallbackActivity" android:exported="true">
+            <intent-filter android:label="android_web_auth">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="appwrite-callback-677d67a10014664e3201" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

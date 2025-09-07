@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/writer_image_picker"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:scaleType="centerCrop"
+        android:src="@drawable/add_image" />
+
+    <EditText
+        android:id="@+id/writer_name_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="দলিল লেখকের নাম" />
+
+    <EditText
+        android:id="@+id/writer_address_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="অফিসের ঠিকানা" />
+
+    <EditText
+        android:id="@+id/writer_phone_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="মোবাইল নম্বর" />
+
+    <EditText
+        android:id="@+id/writer_description_input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="কাজের বিবরণ" />
+
+    <Button
+        android:id="@+id/save_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save" />
+</LinearLayout>

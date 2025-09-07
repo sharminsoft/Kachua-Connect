@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/org_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="সংগঠন নাম" />
+
+    <EditText
+        android:id="@+id/org_area"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="এলাকা/অবস্থান" />
+
+    <EditText
+        android:id="@+id/org_contact1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="যোগাযোগ নম্বর ১" />
+
+    <EditText
+        android:id="@+id/org_contact2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="যোগাযোগ নম্বর ২" />
+
+    <EditText
+        android:id="@+id/org_contact3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="যোগাযোগ নম্বর ৩" />
+</LinearLayout>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardCornerRadius="15dp"
+    android:layout_margin="5dp"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+
+        >
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/parlor_img"
+            />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginStart="5dp"
+            android:padding="3dp"
+
+            >
+            <TextView
+                android:id="@+id/parlorName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:text="Parlor name"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/parlorAddress"
+                android:layout_width="match_parent"
+                android:text="Parlor Address"
+                android:maxLines="2"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/parlorServices"
+                android:layout_width="match_parent"
+                android:text="Services"
+                android:maxLines="3"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/parlorcCntact"
+                android:layout_width="wrap_content"
+                android:text="01634524376"
+                android:background="@drawable/curve_bg"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="3dp"
+                android:paddingBottom="3dp"
+                android:drawablePadding="3dp"
+                android:drawableLeft="@drawable/round_call_24"
+                android:drawableTint="@color/white"
+                android:textColor="@color/white"
+                android:layout_margin="3dp"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+</androidx.cardview.widget.CardView>

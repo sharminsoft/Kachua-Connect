@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Kachua Connect</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="occupation_array">
+        <item>পেশা নির্বাচন করুন</item>
+        <item>রাজমিস্ত্রি</item>
+        <item>ইলেক্ট্রিশিয়ান</item>
+        <item>জেনারেল ওয়ার্কার</item>
+        <item>প্লাম্বার</item>
+        <item>মোটরসাইকেল মেকানিক</item>
+        <item>গাড়ি মেকানিক</item>
+    </string-array>
+
+    <string-array name="institution_types">
+        <item>শিক্ষা প্রতিষ্ঠান নির্বাচন করুন... </item>
+        <item>প্রাথমিক বিদ্যালয়</item>
+        <item>মাধ্যমিক বিদ্যালয়</item>
+        <item>কলেজ</item>
+        <item>কিন্টার গার্ডেন</item>
+        <item>টেকনিক্যাল ইনস্টিটিউট</item>
+        <item>হিফজ মাদ্রাসা</item>
+        <item>এতিমখানা মাদ্রাসা</item>
+        <item>আলিয়া মাদ্রাসা</item>
+        <item>কওমী মাদ্রাসা</item>
+        <item>মহিলা মাদ্রাসা</item>
+    </string-array>
+
+
+</resources>

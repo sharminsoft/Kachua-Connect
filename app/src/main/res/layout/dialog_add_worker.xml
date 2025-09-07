@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/selectImage"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@drawable/add_image"
+        android:contentDescription="Select Image" />
+
+    <EditText
+        android:id="@+id/workerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ওয়ার্কারের নাম "
+        android:inputType="text" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/spainner_bg"
+        >
+
+        <Spinner
+            android:id="@+id/workerOccupation"
+            android:layout_width="match_parent"
+            android:padding="5dp"
+            android:backgroundTint="@color/my_light_primary"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+
+
+    <EditText
+        android:id="@+id/workerAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ওয়ার্কারের ঠিকানা "
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/aboutWorker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ওয়ার্কার সম্পর্কে "
+        android:inputType="textMultiLine" />
+    <EditText
+        android:id="@+id/contactNumberWorker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ওয়ার্কার ওয়ার্কার মোবাইল নম্বর  "
+        android:inputType="textMultiLine" />
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/deliveryman_image"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center"
+        android:src="@drawable/add_image"
+        android:contentDescription="Deliveryman Image Preview"/>
+
+    <EditText
+        android:id="@+id/deliveryman_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ডেলিভারি ম্যান এর নাম"
+        android:inputType="textPersonName" />
+
+    <EditText
+        android:id="@+id/deliveryman_address"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="সম্পূর্ণ ঠিকানা"
+        android:inputType="textPostalAddress"/>
+
+    <EditText
+        android:id="@+id/deliveryman_contact"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="মোবাইল নাম্বার"
+        android:inputType="phone"/>
+
+
+
+
+
+</LinearLayout>
